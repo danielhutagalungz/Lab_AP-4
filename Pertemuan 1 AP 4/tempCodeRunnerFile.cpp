@@ -1,0 +1,1 @@
+// deklarasi variabel tipe data string
